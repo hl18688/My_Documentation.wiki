@@ -1,6 +1,6 @@
 # 5.2.2.1 Remote MongoDB and RabbitMQ Configuration
 
-If you select the **Custom** installation type, or performing a SiPass integrated upgrade, the MongoDB and Rabbit Configuration dialog is displayed after entering the Username and Password for the SiPass service account. With this dialog, a remote hostname can be configured for either RabbitMQ or Mango DB, as well as Username/Password.
+If you select the **Custom** installation type, or you are performing a SiPass integrated upgrade, the MongoDB and Rabbit Configuration dialog is displayed after entering the Username and Password for the SiPass service account. With this dialog, a remote hostname can be configured for either RabbitMQ or Mango DB, as well as Username/Password.
 
 You can click **Next** with no changes.
 
