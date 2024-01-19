@@ -14,7 +14,7 @@ You can click **Next** with no changes.
 **In case when it is required to use the MongoDB/RabbitMQ services running somewhere else**, you can modify the Server name and Credential settings in the MongoDB and RabbitMQ Configuration dialog to ensure a successful remote connection.
 > [!WARNING]
 > After installing SiPass integrated, MongoDB and RabbitMQ should be secured with the SSL communication
-> While setting the Remote MongoDB password, user must avoid the special characters like double quotes ("), greater-than symbol (>), less -than symbol (<)
+> While setting the Remote MongoDB password, user must avoid the special characters like double quotes ("), greater-than symbol (>), less -than symbol (<).
 
 
 
